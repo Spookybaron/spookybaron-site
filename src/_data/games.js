@@ -26,4 +26,10 @@ export default [
     title: "Helpdesk Horde",
     text: "A crowd of problems heads your way. Send replies, pick up a skill, and last until home time.",
   },
+  {
+    href: "/games/ticket-rush/",
+    image: "/img/games/ticket-rush.webp",
+    title: "Ticket Rush",
+    text: "The Comptec ITS crew against a full ticket board. Fit cameras, run cable, rack servers, and dodge Mark’s alerts.",
+  },
 ];
