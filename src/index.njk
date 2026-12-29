@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-description: Luke (Spookybaron), a UK creator. Games, videos, and a journal about making them.
+description: Luke (Spookybaron), a UK creator. Games and videos.
 ---
 <section class="hero">
   <p class="kicker">UK creator</p>
@@ -8,7 +8,7 @@ description: Luke (Spookybaron), a UK creator. Games, videos, and a journal abou
     <span class="intro-line">I’m Luke.</span>
     <span class="brand-line">Spookybaron</span>
   </h1>
-  <p class="lede">I make small games, film ordinary days, and write down how the work gets done. Games, videos, a journal — all in one place.</p>
+  <p class="lede">I make small games and film ordinary days. Games and videos, all in one place.</p>
   <div class="hero-actions">
     <a class="btn" href="/games/">Play a game</a>
     <a class="btn btn-ghost" href="/videos/">Watch the videos</a>
@@ -27,18 +27,6 @@ description: Luke (Spookybaron), a UK creator. Games, videos, and a journal abou
         {%- endfor %}
       </ul>
       <span class="go">Enter the arcade</span>
-    </a>
-  </li>
-  <li class="bento-journal">
-    <a href="/journal/">
-      <p class="kicker">Read</p>
-      <strong>Journal</strong>
-      <span class="blurb">Notes from making the games and the videos, including the quiet weeks.</span>
-      {%- set latestPosts = collections.journal | reverse | head(1) %}
-      {%- if latestPosts | length %}
-      <span class="peek">Latest: {{ latestPosts[0].data.title }}</span>
-      {%- endif %}
-      <span class="go">All entries</span>
     </a>
   </li>
   <li class="bento-videos">
@@ -75,21 +63,6 @@ description: Luke (Spookybaron), a UK creator. Games, videos, and a journal abou
         <strong>{{ game.title }}</strong>
         <span>{{ game.text }}</span>
       </a>
-    </li>
-    {%- endfor %}
-  </ul>
-</section>
-
-<section class="band">
-  <div class="band-head">
-    <h2>From the journal</h2>
-    <a href="/journal/">All entries</a>
-  </div>
-  <ul class="entries">
-    {%- for post in collections.journal | reverse | head(5) %}
-    <li>
-      <a href="{{ post.url }}">{{ post.data.title }}{% if post.data.type == "weekly" %} <span class="kind">Weekly</span>{% endif %}</a>
-      <time datetime="{{ post.date | isoDate }}">{{ post.date | niceDate }}</time>
     </li>
     {%- endfor %}
   </ul>
