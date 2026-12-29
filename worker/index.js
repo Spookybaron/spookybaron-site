@@ -76,6 +76,10 @@ export default {
       url.protocol = "https:";
       return Response.redirect(url.toString(), 301);
     }
+    // The journal was taken down. Old links and the feed go to the home page.
+    if (url.pathname === "/journal" || url.pathname.startsWith("/journal/")) {
+      return Response.redirect(`https://${APEX}/`, 301);
+    }
     if (url.pathname === "/api/youtube" && request.method === "GET") {
       return youtubeResponse(request);
     }

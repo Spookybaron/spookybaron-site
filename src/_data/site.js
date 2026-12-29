@@ -10,10 +10,9 @@ export default {
   url: "https://spookybaron.co.uk",
   beaconToken: publicId(process.env.CF_BEACON_TOKEN),
   googleSiteVerification: publicId(process.env.GOOGLE_SITE_VERIFICATION),
-  description: "Luke (Spookybaron), a UK creator. Games, videos, and a journal.",
+  description: "Luke (Spookybaron), a UK creator. Games and videos.",
   nav: [
     { href: "/games/", label: "Games" },
-    { href: "/journal/", label: "Journal" },
     { href: "/videos/", label: "Videos" },
     { href: "/social/", label: "Social" },
   ],

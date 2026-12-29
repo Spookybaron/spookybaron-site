@@ -21,7 +21,6 @@
   {%- endif %}
   <link rel="stylesheet" href="/css/site.css">
   <link rel="icon" href="/favicon.ico">
-  <link rel="alternate" type="application/atom+xml" href="/journal/feed.xml" title="Journal">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -30,7 +29,7 @@
       <a class="logo" href="/">Spookybaron</a>
       <nav aria-label="Primary">
         {%- for item in site.nav %}
-        <a href="{{ item.href }}"{% if (item.href == "/journal/" and page.url and "/journal/" in page.url) or page.url == item.href %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        <a href="{{ item.href }}"{% if page.url == item.href %} aria-current="page"{% endif %}>{{ item.label }}</a>
         {%- endfor %}
       </nav>
     </div>
@@ -47,7 +46,6 @@
         {%- for item in site.nav %}
         <a href="{{ item.href }}">{{ item.label }}</a>
         {%- endfor %}
-        <a href="/journal/feed.xml">Journal feed</a>
       </nav>
     </div>
   </footer>

@@ -1,24 +1,6 @@
 # spookybaron-site
 
-My website: a home page, games, a journal, videos, and the other places I post. It is live at https://spookybaron.co.uk. It's hosted on Cloudflare and rebuilds on its own whenever something is pushed to `main`.
-
-## Writing a journal entry
-
-1. On GitHub, open the `src/journal` folder and click **Add file → Create new file**.
-2. Name it with the date first, then a few words, e.g. `2026-11-12-new-level.md`. The date in the name is the date the entry shows.
-3. Start the file with a title, then write underneath:
-
-   ```
-   ---
-   title: Working on a new level
-   ---
-
-   Today I added the pub...
-   ```
-
-4. Click **Commit changes**. The site updates a minute or so later.
-
-Entries are written in Markdown: `**bold**`, `*italic*`, `[a link](https://example.com)`, and a blank line between paragraphs. Pictures go in `src/journal/images/`, and an entry links one as `/journal/images/your-picture.png`.
+My website: a home page, games, videos, and the other places I post. It is live at https://spookybaron.co.uk. It's hosted on Cloudflare and rebuilds on its own whenever something is pushed to `main`.
 
 ## Games
 

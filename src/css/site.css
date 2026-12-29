@@ -240,12 +240,10 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.05; letter-spacing: -0.
   gap: 14px;
   grid-template-columns: 1.35fr 1fr;
   grid-template-areas:
-    "games journal"
     "games videos"
-    "social social";
+    "games social";
 }
 .bento-games { grid-area: games; }
-.bento-journal { grid-area: journal; }
 .bento-videos { grid-area: videos; }
 .bento-social { grid-area: social; }
 .bento a {
@@ -266,11 +264,6 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.05; letter-spacing: -0.
 .bento-games a {
   background:
     radial-gradient(520px 260px at 100% 0%, rgba(214, 255, 74, 0.18), transparent 60%),
-    var(--card);
-}
-.bento-journal a {
-  background:
-    radial-gradient(340px 200px at 100% 100%, rgba(255, 177, 90, 0.16), transparent 62%),
     var(--card);
 }
 .bento-videos a {
@@ -813,7 +806,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.05; letter-spacing: -0.
 
 @media (max-width: 860px) {
   .bento, .game-grid { grid-template-columns: 1fr; }
-  .bento { grid-template-areas: "games" "journal" "videos" "social"; }
+  .bento { grid-template-areas: "games" "videos" "social"; }
   .bento-games a { min-height: 0; }
 }
 @media (max-width: 640px) {
