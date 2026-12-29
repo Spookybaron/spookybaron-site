@@ -1,5 +1,5 @@
-// Pulls the latest version of each game from its own GitHub repo and puts it
-// into the built site, under /games/<name>/. Runs after Eleventy on every build.
+// Pulls the latest version of each game from its own GitHub repo (or from the
+// games/ folder here) and puts it into the built site, under /games/<name>/. Runs after Eleventy on every build.
 import { execSync } from "node:child_process";
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -59,6 +59,17 @@ const games = [
 
 const tmp = ".games-tmp";
 rmSync(tmp, { recursive: true, force: true });
+
+// Games kept in this repo, under games/<name>/. A push that changes one
+// rebuilds the site, so its updates go live without touching anything else.
+const localGames = ["titanic"];
+
+for (const name of localGames) {
+  const dest = join("_site", "games", name);
+  cpSync(join("games", name), dest, { recursive: true });
+  const card = cards.find((item) => item.href === `/games/${name}/`);
+  if (card) stampGamePage(join(dest, "index.html"), card);
+}
 
 for (const game of games) {
   const src = join(tmp, game.name);

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Titanic: Alfie's watch</title>
+<meta name="claude:search" content="A 16-bit side-on mystery game set inside a cutaway of the Titanic, drawn to a scale of 1 pixel to 5 cm. The player is Alfie Marsh, a junior steward who relives 14 April 1912, talks to passengers and crew, gathers clues and tries to stop the sinking or save more people. Pixel-art time-loop adventure with ten decks to explore and a fact book about the real ship.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Barlow:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div><h1 id="place">Titanic</h1><span id="deck">Building the ship…</span></div><button id="time" aria-label="Clock: wait, and sound settings">8:00 am</button><button id="nb">Notebook</button><button id="places">Map</button></header>
+<canvas id="mini" role="img" aria-label="Map of the whole ship, stern on the left and bow on the right"></canvas>
+<div id="wrap"><canvas id="view" role="img" aria-label="Side view inside the ship"></canvas>
+<button id="goalbar"><span id="goal"></span></button><p id="tip" hidden>Tap anywhere on the ship and Alfie will find his way there. Tap the yellow goal to head straight for it.</p>
+<div id="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><span id="zl"></span></div>
+<p id="toast" hidden></p><button id="T" hidden></button></div>
+<footer><button id="L" aria-label="Walk left, towards the stern">◀</button><button id="R" aria-label="Walk right, towards the bow">▶</button><button id="U">▲</button><button id="D">▼</button></footer>
+<section id="talk" hidden aria-label="Conversation"><div id="box"><canvas id="face" width="40" height="40"></canvas><div><b id="who"></b><span id="role"></span><p id="line" aria-hidden="true"></p><span id="more" hidden>Tap to go on</span></div></div><div id="opts"></div></section>
+<dialog id="book" aria-label="Notebook"><div class="bar"><h2>Notebook</h2><button class="x">Close</button></div><div id="tabs"></div><div id="page"></div></dialog>
+<dialog id="dlg" aria-label="Map"><div class="bar"><h2>Map</h2><button class="x">Close</button></div><p id="count"></p><div id="list"></div></dialog>
+<dialog id="clockDlg" aria-label="Clock"><div class="bar"><h2>Wait until</h2><button class="x">Close</button></div><div id="waits"></div><h3>Settings</h3><div class="two"><button id="sndOn"></button><button id="musOn"></button></div><button id="restart">Start the whole story again</button></dialog>
+<section id="scr"></section><div id="fade"></div><div id="live" class="sr" aria-live="polite"></div>
+<script src="ship.js"></script><script src="art.js"></script><script src="audio.js"></script><script src="story.js"></script><script src="extras.js"></script><script src="facts.js"></script><script src="title.js"></script><script src="intro.js"></script><script src="game.js"></script>
+</body></html>

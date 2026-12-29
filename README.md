@@ -30,8 +30,11 @@ The games right now:
 - Grok Snake — `/games/grok-snake/`
 - Cheeky Pete — `/games/cheeky-pete/`
 - Helpdesk Horde — `/games/helpdesk-horde/`
+- Titanic: Alfie’s Watch — `/games/titanic/`
 
-A change to a game repo doesn't rebuild this site by itself. To pick it up, push anything here, or click **Retry deployment** on the latest deploy in Cloudflare.
+Titanic is the exception: its files are in this repo, in `games/titanic/`, so a change to them goes live on its own.
+
+For the others, a change to a game repo doesn't rebuild this site by itself. To pick it up, push anything here, or click **Retry deployment** on the latest deploy in Cloudflare.
 
 ## Videos and social
 

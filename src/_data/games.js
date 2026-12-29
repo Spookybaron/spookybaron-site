@@ -26,4 +26,10 @@ export default [
     title: "Helpdesk Horde",
     text: "A crowd of problems heads your way. Send replies, pick up a skill, and last until home time.",
   },
+  {
+    href: "/games/titanic/",
+    image: "/img/games/titanic.webp",
+    title: "Titanic: Alfie’s Watch",
+    text: "You are a junior steward, reliving 14 April 1912. Explore the whole ship, find the clues, and try to stop it.",
+  },
 ];
