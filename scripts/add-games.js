@@ -62,7 +62,7 @@ rmSync(tmp, { recursive: true, force: true });
 
 // Games kept in this repo, under games/<name>/. A push that changes one
 // rebuilds the site, so its updates go live without touching anything else.
-const localGames = ["titanic"];
+const localGames = ["titanic", "blackpool-beach-patrol"];
 
 for (const name of localGames) {
   const dest = join("_site", "games", name);

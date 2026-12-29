@@ -32,4 +32,10 @@ export default [
     title: "Titanic: Alfie’s Watch",
     text: "You are a junior steward, reliving 14 April 1912. Explore the whole ship, find the clues, and try to stop it.",
   },
+  {
+    href: "/games/blackpool-beach-patrol/",
+    image: "/img/games/blackpool-beach-patrol.webp",
+    title: "Blackpool Beach Patrol",
+    text: "You are the lifeguard on a packed beach. Tow back runaway flamingos, dodge the sewage and beat the tide.",
+  },
 ];

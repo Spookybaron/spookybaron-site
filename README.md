@@ -13,8 +13,11 @@ The games right now:
 - Cheeky Pete — `/games/cheeky-pete/`
 - Helpdesk Horde — `/games/helpdesk-horde/`
 - Titanic: Alfie’s Watch — `/games/titanic/`
+- Blackpool Beach Patrol — `/games/blackpool-beach-patrol/`
 
-Titanic is the exception: its files are in this repo, in `games/titanic/`, so a change to them goes live on its own.
+Titanic and Blackpool Beach Patrol are the exceptions: their files are in this repo, in `games/`, so a change to them goes live on its own.
+
+Blackpool Beach Patrol is a Godot web export. Cloudflare will not host a file over 25 MB, so `engine.bin` is the exported `index.wasm` gzipped, and `index.html` unpacks it. To update the game, replace `index.pck` with the new export (and `engine.bin` and `index.js` too if the Godot version changed), and put the new `index.pck` size in `fileSizes` in `index.html`.
 
 For the others, a change to a game repo doesn't rebuild this site by itself. To pick it up, push anything here, or click **Retry deployment** on the latest deploy in Cloudflare.
 
