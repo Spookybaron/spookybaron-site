@@ -38,4 +38,10 @@ export default [
     title: "Blackpool Beach Patrol",
     text: "You are the lifeguard on a packed beach. Tow back runaway flamingos, dodge the sewage and beat the tide.",
   },
+  {
+    href: "/games/blackpool-night-patrol/",
+    image: "/img/games/blackpool-night-patrol.webp",
+    title: "Blackpool Night Patrol",
+    text: "The beach has gone home and the town is just getting started. Drift a patrol car round Blackpool, calm the rows and get the drunks home.",
+  },
 ];
