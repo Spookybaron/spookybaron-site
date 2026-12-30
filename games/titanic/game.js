@@ -57,8 +57,8 @@ function goTo(d,x,room,who){if(A.climb||paused)return;const s=SEGS[d]&&SEGS[d][s
  const p=route(A,{d,x:room&&!room.o?room.door:x});if(!p)return;A.room=null;plan=p;if(room&&!room.o){plan.push({enter:room},{d,x:Math.max(room.a+10,Math.min(room.b-10,x))})}if(who)plan.push({talk:who});speed=Math.max(170,p.len/9)}
 function goWho(id){const c=P[id];if(!here_(c)){note('Nobody can find '+c.n);return}const g=SEGS[c.pd][segOf(c.pd,c.px)],r=roomAt(c.pd,c.px);let x=c.px+(c.obj?0:c.px>A.x?-17:17);if(x<g[0]+8||x>g[1]-8)x=2*c.px-x;goTo(c.pd,r&&!r.o?Math.max(r.a+10,Math.min(r.b-10,x)):x,r,c)}
 function placeName(){if(A.d===10)return"Crow's nest";const r=A.room||roomAt(A.d,A.x);if(A.room||(r&&r.o))return r.n;const s=STAIRS.find(s=>s.s.includes(A.d)&&Math.abs(s.x-A.x)<(s.k==='ladder'?10:46));if(s)return s.n;
- if(A.d===5&&A.x<4480)return'Scotland Road';if(A.d===2&&A.x<650)return'Poop deck';if(A.d===2&&A.x>4600)return'Forecastle';if(A.d===3&&((A.x>640&&A.x<961)||(A.x>4314&&A.x<4619)))return'Well deck';return A.d===0?'Boat deck promenade':'Corridor'}
-const outside=()=>A.d===10||(A.d===0&&!A.room)||(A.d===2&&(A.x<650||A.x>4600))||(A.d===3&&((A.x>640&&A.x<961)||(A.x>4314&&A.x<4619)));
+ if(A.d===5&&A.x<4480)return'Scotland Road';if(A.d===2&&A.x<650)return'Poop deck';if(A.d===2&&A.x>4600)return'Forecastle';if(A.d===3&&((A.x>640&&A.x<872)||(A.x>4314&&A.x<4619)))return'Well deck';return A.d===0?'Boat deck promenade':'Corridor'}
+const outside=()=>A.d===10||(A.d===0&&!A.room)||(A.d===2&&(A.x<650||A.x>4600))||(A.d===3&&((A.x>640&&A.x<872)||(A.x>4314&&A.x<4619)));
 function visit(){const r=A.room||roomAt(A.d,A.x),k=A.d===10?"10|Crow's nest":r&&(r.o||A.room)?r.d+'|'+r.n:'';if(k&&!seen.has(k)){seen.add(k);const f=FACTS.find(f=>f.at&&f.at.includes(k.split('|')[1]));if(f&&!S.facts?.[f.t]){(S.facts=S.facts||{})[f.t]=1;note('Real ship: '+f.t)}}}
 let stepSound=0;
 function step(dt){A.moving=false;const w0=A.walk;

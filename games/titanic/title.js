@@ -28,7 +28,7 @@ const Title={w:0,h:0,a:1,
   /* the ship at night: dark hull, every window alight */
   const sw=this.sw=Math.round(w*(wide?.56:.86)),s=this.s=sw/CW,sh=Math.round(CH*s),q=this.ship=mk(sw,sh),t=q.getContext('2d');t.imageSmoothingQuality='high';let src=base,k=1;for(const m of mips)if(m[1]>=s*.9){src=m[0];k=m[1]}t.drawImage(src,0,0,sw,sh);t.drawImage(skin,0,0,sw,sh);
   t.globalCompositeOperation='source-atop';t.fillStyle='rgba(7,12,34,.6)';t.fillRect(0,0,sw,sh);t.fillStyle='rgba(150,190,220,.12)';t.fillRect(0,0,sw,(FY(0)+OY)*s);t.globalCompositeOperation='source-over';
-  const lit=(y,a,b,st,p)=>{for(let x=a;x<b;x+=st){if(rnd()>p)continue;t.fillStyle=rnd()<.75?'#ffd98a':'#ffbf63';t.fillRect(Math.round((x+OX)*s),Math.round((y+OY)*s),1,1)}},g_=2.6/s;lit(FY(1)-30,1170,4240,g_*.8,.9);lit(FY(2)-32,980,4300,g_*.8,.92);lit(KEEL-424,60,5320,g_,.8);lit(KEEL-360,90,5300,g_,.75);lit(KEEL-302,150,5280,g_*1.2,.6);lit(FY(0)-28,1180,4240,g_*1.4,.7);
+  const lit=(y,a,b,st,p)=>{for(let x=a;x<b;x+=st){if(rnd()>p)continue;t.fillStyle=rnd()<.75?'#ffd98a':'#ffbf63';t.fillRect(Math.round((x+OX)*s),Math.round((y+OY)*s),1,1)}},g_=2.6/s;lit(FY(1)-30,1170,4240,g_*.8,.9);lit(FY(2)-32,884,4300,g_*.8,.92);lit(KEEL-424,60,5320,g_,.8);lit(KEEL-360,90,5300,g_,.75);lit(KEEL-302,150,5280,g_*1.2,.6);lit(FY(0)-28,1180,4240,g_*1.4,.7);
   t.fillStyle='#fff6cf';t.fillRect(Math.round((4560+OX)*s)-1,Math.round((66+OY)*s),2,2);
   this.glow=mk(sw,Math.round(sh*.5));const u=this.glow.getContext('2d'),gr=u.createRadialGradient(sw*.5,sh*.25,2,sw*.5,sh*.25,sw*.5);gr.addColorStop(0,'rgba(255,196,110,.34)');gr.addColorStop(1,'rgba(255,196,110,0)');u.fillStyle=gr;u.fillRect(0,0,sw,sh);
   this.puffs=[];this.t0=0},
